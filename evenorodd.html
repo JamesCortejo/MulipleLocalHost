@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CON Website</title>
+  <style>
+    body { 
+      font-family: Arial; 
+      text-align: center; 
+      margin-top: 50px; 
+    }
+    input {
+      padding: 8px;
+      width: 100px;
+      text-align: center;
+    }
+    button {
+      padding: 8px 16px;
+      margin-left: 10px;
+    }
+  </style>
+</head>
+<body>
+  <h1>Welcome to the CON Website</h1>
+  <p>This is running on <b>localhost:3002</b></p>
+
+  <h2>Check if a number is even or odd:</h2>
+  <form id="checkForm">
+    <input type="number" id="numberInput" placeholder="Enter number" required>
+    <button type="submit">Check</button>
+  </form>
+
+  <p id="result"></p>
+
+  <script>
+    document.getElementById("checkForm").addEventListener("submit", function(e) {
+      e.preventDefault();
+      const num = document.getElementById("numberInput").value;
+      window.location.href = "/" + num; // redirects to /2 or /3
+    });
+  </script>
+
+  <br>
+  <a href="http://localhost:3000">Go to COB Website</a><br>
+  <a href="http://localhost:3001">Go to COT Website</a>
+</body>
+</html>
